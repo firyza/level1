@@ -1,0 +1,14 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a ;
+
+    cout << "Eded daxil edin: ";
+    cin >> a ;
+    
+    cout << "Sahesi: " << a * a << endl;
+    cout << "Perimetri: " << a * 4 << endl;
+    
+    return 0;
+}

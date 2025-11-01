@@ -1,0 +1,13 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a;
+    cout << "Saniye daxil edin: ";
+    cin >> a;
+
+    cout << "Dəqiqə = " << a / 60 << endl;
+    cout << "Saat = " << a / 3600 << endl;
+
+    return 0;
+}

@@ -1,0 +1,13 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int r;
+    cout << "Radiusu daxil edin: ";
+    cin >> r;
+
+    cout << "Sahesi = " << 3 * r * r << endl;
+    cout << "Cevresi = " << 2 * 3 * r << endl;
+
+    return 0;
+}
